@@ -31,6 +31,7 @@ glm_model <- train(am ~ mpg, # classification
 p <- predict(glm_model, newdata=split_data[[2]])
 
 acc <- mean(p == split_data[[2]]$am)
+acc
 
 
 ## Model is overfitting
